@@ -71,7 +71,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 ## Certifications
 
-<img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA_Security%2B-C8202F?style=for-the-badge" />
+[![CompTIA Security+ ce Certification](./comptia-security-ce-certification.png)](https://www.credly.com/badges/2e4a5b22-fd7f-4769-a8e8-a8964bdef864/public_url)
 
 ## Projects
 
