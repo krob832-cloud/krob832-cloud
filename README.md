@@ -10,7 +10,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 ## Skills
 
-| Skill area | Associated project |
+| Skill | Associated project |
 | --- | --- |
 | Joiner, mover, and leaver automation with PowerShell, including department-based group assignment and removal | [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation) |
 | MFA, device compliance, and location-based policy design | [02. Microsoft Entra Conditional Access](#02-microsoft-entra-conditional-access) |
@@ -75,13 +75,11 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 ## Projects
 
-### 01. Active Directory lifecycle automation
-
-**In progress.** I wrote a PowerShell script and sample HR feeds for onboarding, role changes, and offboarding. The script uses an employee ID to preserve the same AD account through a transfer and replaces prior managed group memberships with the groups approved for the new role. Next I’ll run the scenarios in Windows Server AD DS and capture before-and-after evidence.
+### [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation)
 
 ### 02. Microsoft Entra Conditional Access
 
-**Planned.** Design policies for MFA, compliant devices, and location-based restrictions. Document the business justification, scope, exceptions, and test cases for each policy.
+**In Progress.** Design policies for MFA, compliant devices, and location-based restrictions. Document the business justification, scope, exceptions, and test cases for each policy.
 
 ### 03. Access review and recertification
 
