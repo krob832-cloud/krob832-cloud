@@ -12,8 +12,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 | Skill area | Associated project |
 | --- | --- |
-| Joiner, mover, and leaver automation with PowerShell | [01. Active Directory lifecycle automation](#01-active-directory-lifecycle-automation) |
-| Role-based group assignment and removal | [01. Active Directory lifecycle automation](#01-active-directory-lifecycle-automation) |
+| Joiner, mover, and leaver automation with PowerShell, including department-based group assignment and removal | [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation) |
 | MFA, device compliance, and location-based policy design | [02. Microsoft Entra Conditional Access](#02-microsoft-entra-conditional-access) |
 | Access recertification, least privilege, and audit documentation | [03. Access review and recertification](#03-access-review-and-recertification) |
 | Service account, API key, and app registration governance | [04. Non-human identity inventory](#04-non-human-identity-inventory) |
