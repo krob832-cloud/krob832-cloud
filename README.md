@@ -13,7 +13,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 | Skill | Associated project |
 | --- | --- |
 | Joiner, mover, and leaver automation with PowerShell, including department-based group assignment and removal | [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation) |
-| MFA, device compliance, and location-based policy design | [02. Microsoft Entra Conditional Access](#02-microsoft-entra-conditional-access) |
+| MFA, device compliance, and location-based policy design | [02. Microsoft Entra Conditional Access](https://github.com/krob832-cloud/Microsoft-Entra-Conditional-Access-Lab/tree/main) |
 | Access recertification, least privilege, and audit documentation | [03. Access review and recertification](#03-access-review-and-recertification) |
 | Service account, API key, and app registration governance | [04. Non-human identity inventory](#04-non-human-identity-inventory) |
 | Cross-platform identity administration | [05. AD vs. Entra ID vs. Okta](#05-ad-vs-entra-id-vs-okta) |
@@ -77,9 +77,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 ### [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation)
 
-### 02. Microsoft Entra Conditional Access
-
-**In Progress.** Design policies for MFA, compliant devices, and location-based restrictions. Document the business justification, scope, exceptions, and test cases for each policy.
+### [02. Microsoft Entra Conditional Access](https://github.com/krob832-cloud/Microsoft-Entra-Conditional-Access-Lab/tree/main)
 
 ### 03. Access review and recertification
 
