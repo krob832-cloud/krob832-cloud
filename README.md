@@ -14,7 +14,7 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 | --- | --- |
 | Joiner, mover, and leaver automation with PowerShell, including department-based group assignment and removal | [01. Active Directory lifecycle automation](https://github.com/krob832-cloud/Active-Directory-Lifecycle-Automation) |
 | MFA, device compliance, and location-based policy design | [02. Microsoft Entra Conditional Access](https://github.com/krob832-cloud/Microsoft-Entra-Conditional-Access-Lab/tree/main) |
-| Access recertification, least privilege, and audit documentation | [03. Access review and recertification](#03-access-review-and-recertification) |
+| Access recertification, least privilege, and audit documentation | [03. Access review and recertification](https://github.com/krob832-cloud/Access-Review-and-Recertification-Lab/tree/main) |
 | Service account, API key, and app registration governance | [04. Non-human identity inventory](#04-non-human-identity-inventory) |
 | Cross-platform identity administration | [05. AD vs. Entra ID vs. Okta](#05-ad-vs-entra-id-vs-okta) |
 
@@ -79,13 +79,11 @@ I’m pursuing an IAM Analyst role focused on identity lifecycle management, acc
 
 ### [02. Microsoft Entra Conditional Access](https://github.com/krob832-cloud/Microsoft-Entra-Conditional-Access-Lab/tree/main)
 
-### 03. Access review and recertification
-
-**Planned.** Review access in a simulated enterprise. Investigate a stale account, excessive privileges, and access accumulated through role changes. Document reviewer decisions, remediation, and verification.
+### [03. Access review and recertification](https://github.com/krob832-cloud/Access-Review-and-Recertification-Lab/tree/main)
 
 ### 04. Non-human identity inventory
 
-**Planned.** Inventory service accounts, API keys, and application registrations. Check ownership, credential rotation, permission scope, and continued business need. Record which identities or credentials to keep, restrict, rotate, or retire.
+**In Progress:** Inventory service accounts, API keys, and application registrations. Check ownership, credential rotation, permission scope, and continued business need. Record which identities or credentials to keep, restrict, rotate, or retire.
 
 ### 05. AD vs. Entra ID vs. Okta
 
